@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Trust Index — AI Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">AI Trust Index</a>
+
+      <nav class="nav">
+        <a href="index.html" data-i18n="navHome">Басты бет</a>
+        <a href="analytics.html" data-i18n="navAnalytics">Талдау</a>
+        <a class="active" href="ai-lab.html" data-i18n="navAiLab">AI Lab</a>
+        <a href="survey.html" data-i18n="navSurvey">Сауалнама</a>
+        <a href="about.html" data-i18n="navAbout">Біз туралы</a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" data-lang="kk" class="lang-btn active">KK</button>
+        <button type="button" data-lang="ru" class="lang-btn">RU</button>
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 data-i18n="labTitle">AI-агент: Сенім сценарийін талдау</h1>
+      <p class="lead-dark" data-i18n="labLead">
+        Саланы және қолданушы тәжірибесін таңдаңыз — агент тәуекел деңгейі мен сенімді арттыру ұсынысын шығарады.
+      </p>
+
+      <div class="controls">
+        <select id="agentSector">
+          <option value="gov">Мемлекеттік қызмет (eGov)</option>
+          <option value="edu">Білім беру</option>
+          <option value="bank">Банк және финтех</option>
+          <option value="med">Медицина</option>
+        </select>
+        <select id="agentExperience">
+          <option value="beginner">Бастауыш қолданушы</option>
+          <option value="daily">Күнделікті қолданушы</option>
+          <option value="expert">Маман / Талдаушы</option>
+        </select>
+        <button id="runAgentBtn" class="btn primary" type="button" data-i18n="runAgentBtn">Талдау жасау</button>
+      </div>
+
+      <div id="agentOutput" class="result-box">
+        <strong data-i18n="agentDefault">Саланы таңдап, «Талдау жасау» батырмасын басыңыз.</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>AI-анимация / Видео блок</h2>
+      <div class="pulse-banner">
+        <div class="pulse-dot"></div>
+        <span>AI Trust Telemetry • 4 сала бойынша динамикалық бақылау</span>
+      </div>
+      <video controls preload="metadata" style="width:100%; max-width:720px; border-radius:10px; margin-top:14px;">
+        <source src="videos/ai-intro.mp4" type="video/mp4" />
+      </video>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerAuthors">Авторлар: Таңжарық Мадина, Абдрахманова Айгерим • Пән: АКТ</p>
+      <p data-i18n="footerOrg">Нархоз университеті — Цифрлық технологиялар мектебі • ©️ 2026</p>
+      <a href="#top" data-i18n="backToTop">Жоғарыға оралу</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

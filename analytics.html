@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Trust Index — Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">AI Trust Index</a>
+
+      <nav class="nav">
+        <a href="index.html" data-i18n="navHome">Басты бет</a>
+        <a class="active" href="analytics.html" data-i18n="navAnalytics">Талдау</a>
+        <a href="ai-lab.html" data-i18n="navAiLab">AI Lab</a>
+        <a href="survey.html" data-i18n="navSurvey">Сауалнама</a>
+        <a href="about.html" data-i18n="navAbout">Біз туралы</a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" data-lang="kk" class="lang-btn active">KK</button>
+        <button type="button" data-lang="ru" class="lang-btn">RU</button>
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 data-i18n="analyticsTitle">4 саладағы AI-ға сенім талдауы</h1>
+      <p class="lead-dark" data-i18n="analyticsLead">
+        Білім беру, медицина, банк және мемлекеттік қызмет салаларындағы сенім деңгейі, қауіптер мен негізгі факторлар.
+      </p>
+
+      <div class="controls">
+        <input id="searchInput" type="text" placeholder="Сала немесе фактор бойынша іздеу..." />
+        <select id="riskFilter">
+          <option value="all">Барлық тәуекел</option>
+          <option value="low">Төмен / Низкий / Low</option>
+          <option value="medium">Орташа / Средний / Medium</option>
+          <option value="high">Жоғары / Высокий / High</option>
+        </select>
+        <button id="sortTrustBtn" class="btn primary" type="button" data-i18n="sortBtn">
+          Сенім % бойынша сұрыптау
+        </button>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th data-i18n="colSector">Сала</th>
+            <th data-i18n="colTrust">Сенім (%)</th>
+            <th data-i18n="colRisk">Тәуекел деңгейі</th>
+            <th data-i18n="colFactor">Негізгі фактор</th>
+          </tr>
+        </thead>
+        <tbody id="trustTableBody"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <div class="gallery">
+        <figure>
+          <img src="images/edu.png" alt="Education AI" />
+          <figcaption data-i18n="secEdu">1. Білім беру</figcaption>
+        </figure>
+        <figure>
+          <img src="images/med.png" alt="Healthcare AI" />
+          <figcaption data-i18n="secMed">2. Медицина</figcaption>
+        </figure>
+        <figure>
+          <img src="images/bank.png" alt="Banking AI" />
+          <figcaption data-i18n="secBank">3. Банк және финтех</figcaption>
+        </figure>
+        <figure>
+          <img src="images/gov.png" alt="Gov AI" />
+          <figcaption data-i18n="secGov">4. Мемлекеттік қызмет</figcaption>
+        </figure>
+      </div>
+    </section>
+
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerAuthors">Авторлар: Таңжарық Мадина, Абдрахманова Айгерим • Пән: АКТ</p>
+      <p data-i18n="footerOrg">Нархоз университеті — Цифрлық технологиялар мектебі • ©️ 2026</p>
+      <a href="#top" data-i18n="backToTop">Жоғарыға оралу</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
