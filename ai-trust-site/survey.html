@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Trust Index — Survey & Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">AI Trust Index</a>
+
+      <nav class="nav">
+        <a href="index.html" data-i18n="navHome">Басты бет</a>
+        <a href="analytics.html" data-i18n="navAnalytics">Талдау</a>
+        <a href="ai-lab.html" data-i18n="navAiLab">AI Lab</a>
+        <a class="active" href="survey.html" data-i18n="navSurvey">Сауалнама</a>
+        <a href="about.html" data-i18n="navAbout">Біз туралы</a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" data-lang="kk" class="lang-btn active">KK</button>
+        <button type="button" data-lang="ru" class="lang-btn">RU</button>
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 data-i18n="surveyTitle">Сауалнама: AI-ға сенім деңгейіңіз</h1>
+      <p class="lead-dark" data-i18n="surveyLead">
+        Саланы таңдап, 1-ден 5-ке дейін баға қойыңыз. Жауаптар браузерде сақталады және орташа балл есептеледі.
+      </p>
+
+      <form id="surveyForm" class="controls">
+        <select id="surveySector">
+          <option value="gov" data-i18n="secGov">Мемлекеттік қызмет</option>
+          <option value="edu" data-i18n="secEdu">Білім беру</option>
+          <option value="bank" data-i18n="secBank">Банк және финтех</option>
+          <option value="med" data-i18n="secMed">Медицина</option>
+        </select>
+        <select id="surveyScore">
+          <option value="5" data-i18n="score5">5 — Толық сенемін</option>
+          <option value="4" data-i18n="score4">4 — Көбіне сенемін</option>
+          <option value="3" data-i18n="score3">3 — Бейтарап</option>
+          <option value="2" data-i18n="score2">2 — Күмәнданамын</option>
+          <option value="1" data-i18n="score1">1 — Мүлдем сенбеймін</option>
+        </select>
+        <button type="submit" class="btn primary" data-i18n="btnSubmit">Жіберу</button>
+      </form>
+
+      <div id="surveySummary" class="result-box" data-i18n="surveyEmpty">
+        Әзірге жауап жоқ. Бірінші бағаны жіберіп көріңіз.
+      </div>
+    </section>
+    <section class="card">
+  <h2>Қосымша сауалнама (Google Forms)</h2>
+  <a class="btn primary" href="https://forms.gle/HZHafHbFUFYBDj8cA" target="_blank" rel="noopener">
+    Google Forms сауалнамасын ашу
+  </a>
+</section>
+    <section class="card">
+  <h2>AI-көмекші (Telegram бот)</h2>
+  <p>Нақты сұрақтарға жауап беретін AI-бот Telegram-да ашылады.</p>
+  <a class="btn primary" href="https://t.me/aigasenimbot" target="_blank" rel="noopener">
+    Telegram AI-ботты ашу
+  </a>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerAuthors">Авторлар: Таңжарық Мадина, Абдрахманова Айгерим • Пән: АКТ</p>
+      <p data-i18n="footerOrg">Нархоз университеті — Цифрлық технологиялар мектебі • ©️ 2026</p>
+      <a href="#top" data-i18n="backToTop">Жоғарыға оралу</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
